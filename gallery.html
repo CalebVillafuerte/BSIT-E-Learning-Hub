@@ -1,0 +1,187 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="View the BSIT E-Learning Hub learning gallery.">
+
+    <title>Gallery | BSIT E-Learning Hub</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <div class="container nav-wrap">
+            <a class="brand" href="index.html">
+                <span class="brand-mark">E</span>
+                <span>BSIT <b>E-Learning Hub</b></span>
+            </a>
+
+            <button class="menu-toggle"
+                    aria-label="Open navigation"
+                    aria-expanded="false">
+                ☰
+            </button>
+
+            <nav class="main-nav" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="courses.html">Courses</a>
+                <a class="active" href="gallery.html">Outputs</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <button class="theme-toggle"
+                    type="button"
+                    aria-label="Toggle dark mode">
+                ◐
+            </button>
+        </div>
+    </header>
+
+
+<main id="main">
+
+    <!-- Page Hero Section -->
+    <section class="page-hero">
+        <div class="container">
+            <p class="eyebrow">LEARN AND PRACTICE</p>
+            <h1>Code Examples & <span>Outputs.</span></h1>
+            <p class="lead narrow">
+                Explore simple examples of different programming and web
+                development topics with their corresponding outputs.
+            </p>
+        </div>
+    </section>
+
+    <!-- Code and Output Gallery -->
+    <section class="section">
+        <div class="container">
+
+            <div class="section-header">
+                <span class="section-label">PRACTICE CORNER</span>
+                <h2>Explore the Examples</h2>
+                <p>Learn how each code works and see its expected output.</p>
+            </div>
+
+            <div class="examples-grid">
+
+                <!-- HTML Example -->
+                <article class="example-card">
+                    <h3>HTML</h3>
+                    <p>Create a simple heading and paragraph.</p>
+
+                    <h4>HTML Code</h4>
+                    <pre><code>&lt;h2&gt;Hello, World!&lt;/h2&gt;
+&lt;p&gt;Welcome to BSIT!&lt;/p&gt;</code></pre>
+
+                    <h4>Output</h4>
+                    <div class="example-output html-output">
+                        <h2>Hello, World!</h2>
+                        <p>Welcome to BSIT!</p>
+                    </div>
+                </article>
+
+                <!-- CSS Example -->
+                <article class="example-card">
+                    <h3>CSS</h3>
+                    <p>Change the color and size of a heading.</p>
+
+                    <h4>CSS Code</h4>
+                    <pre><code>h2 {
+    color: blue;
+    font-size: 28px;
+}</code></pre>
+
+                    <h4>Output</h4>
+                    <div class="example-output">
+                        <h2 class="css-output">Hello, CSS!</h2>
+                    </div>
+                </article>
+
+                <!-- JavaScript Example -->
+                <article class="example-card">
+                    <h3>JAVASCRIPT</h3>
+                    <p>Display a message when a button is clicked.</p>
+
+                    <h4>JavaScript Code</h4>
+                    <pre><code>function showMessage() {
+    alert("Hello, BSIT!");
+}</code></pre>
+
+                    <h4>Output</h4>
+                    <div class="example-output">
+                        <button type="button"
+                            class="demo-button"
+                            onclick="alert('Hello, BSIT!')">
+                            Click Me
+                        </button>
+                        <p class="output-note">
+                            Click the button to see the message.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- SQL Example -->
+                <article class="example-card">
+                    <h3>SQL</h3>
+                    <p>Retrieve student names from a database table.</p>
+
+                    <h4>SQL Code</h4>
+                    <pre><code>SELECT name
+FROM students;</code></pre>
+
+                    <h4>Expected Output</h4>
+                    <div class="example-output">
+                        <table class="output-table">
+                            <tr><th>name</th></tr>
+                            <tr><td>Alex</td></tr>
+                            <tr><td>Maria</td></tr>
+                            <tr><td>John</td></tr>
+                        </table>
+                    </div>
+                </article>
+
+                <!-- Python Example -->
+                <article class="example-card">
+                    <h3>PYTHON</h3>
+                    <p>Print a simple greeting on the screen.</p>
+
+                    <h4>Python Code</h4>
+                    <pre><code>name = "BSIT Student"
+print("Hello, " + name)</code></pre>
+
+                    <h4>Output</h4>
+                    <div class="example-output terminal-output">
+                        Hello, BSIT Student
+                    </div>
+                </article>
+
+                <!-- Java Example -->
+                <article class="example-card">
+                    <h3>JAVA</h3>
+                    <p>Display a greeting using Java.</p>
+
+                    <h4>Java Code</h4>
+                    <pre><code>public class Main {
+    public static void main(String[] args) {
+        System.out.println("Hello, BSIT!");
+    }
+}</code></pre>
+
+                    <h4>Output</h4>
+                    <div class="example-output terminal-output">
+                        Hello, BSIT!
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+</main>
